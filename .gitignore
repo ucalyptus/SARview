@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+*.xcuserstate
+
+# Never commit downloaded SAR imagery or product archives.
+*.SAFE/
+*.zip
+*.tif
+*.tiff

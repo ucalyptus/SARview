@@ -11,7 +11,7 @@ A lightweight native macOS viewer for SAR imagery.
 ## Run
 
 ```sh
-cd ~/hustles/SARview
+cd ~/SARview
 swift run SARView
 ```
 
